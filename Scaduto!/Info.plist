@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 Eugenio Vacca. SPDX-License-Identifier: Apache-2.0. Developed with assistance from OpenAI Codex. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CKSharingSupported</key>
+	<true/>
+	<key>NSUbiquitousContainers</key>
+	<dict>
+		<key>PUBLIC_CONTAINER</key>
+		<dict>
+			<key>NSUbiquitousContainerIsDocumentScopePublic</key>
+			<true/>
+			<key>NSUbiquitousContainerName</key>
+			<string>Scaduto!</string>
+			<key>NSUbiquitousContainerSupportedFolderLevels</key>
+			<string>Any</string>
+		</dict>
+	</dict>
+	<key>ProductSources</key>
+	<array>
+		<dict>
+			<key>enabled</key>
+			<true/>
+			<key>endpoint</key>
+			<string>https://world.openfoodfacts.org/api/v3/product</string>
+			<key>id</key>
+			<string>openfoodfacts</string>
+			<key>kind</key>
+			<string>openFoodFacts</string>
+			<key>minimumInterval</key>
+			<real>4.0</real>
+			<key>name</key>
+			<string>Open Food Facts</string>
+			<key>timeout</key>
+			<real>12.0</real>
+			<key>userAgent</key>
+			<string>Scaduto/$(MARKETING_VERSION) ($(PRODUCT_BUNDLE_IDENTIFIER))</string>
+		</dict>
+	</array>
+	<key>StorageConfiguration</key>
+	<dict>
+		<key>CloudArchiveFolder</key>
+		<string>ScadutoArchive</string>
+		<key>CloudDocumentsFolder</key>
+		<string>Scaduto!</string>
+		<key>DefaultMode</key>
+		<string>cloud</string>
+		<key>ICloudContainerIdentifier</key>
+		<string>$(SCADUTO_ICLOUD_CONTAINER)</string>
+		<key>Identifier</key>
+		<string>managed-storage-v1</string>
+		<key>LocalArchiveFileName</key>
+		<string>products.json</string>
+		<key>LocalDirectoryName</key>
+		<string>Scaduto</string>
+		<key>SchemaVersion</key>
+		<integer>1</integer>
+	</dict>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.data</string>
+			</array>
+			<key>UTTypeDescription</key>
+			<string>Scaduto! protected backup</string>
+			<key>UTTypeIdentifier</key>
+			<string>org.example.Scaduto.encrypted-backup</string>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>scadutobackup</string>
+				</array>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

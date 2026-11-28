@@ -1,0 +1,6 @@
+// Copyright 2026 Eugenio Vacca. SPDX-License-Identifier: Apache-2.0.
+// Developed with assistance from OpenAI Codex.
+// Copy Signing.example.xcconfig to Signing.xcconfig for your own account.
+SCADUTO_BUNDLE_IDENTIFIER = org.example.Scaduto
+SCADUTO_ICLOUD_CONTAINER = iCloud.org.example.Scaduto
+#include? "Signing.xcconfig"

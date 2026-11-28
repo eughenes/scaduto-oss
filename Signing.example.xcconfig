@@ -1,0 +1,4 @@
+// Set identifiers for capabilities configured in your Apple Developer account.
+DEVELOPMENT_TEAM = YOUR_TEAM_ID
+SCADUTO_BUNDLE_IDENTIFIER = org.example.Scaduto
+SCADUTO_ICLOUD_CONTAINER = iCloud.org.example.Scaduto

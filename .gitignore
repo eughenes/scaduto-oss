@@ -1,0 +1,15 @@
+Signing.xcconfig
+xcuserdata/
+DerivedData/
+build/
+.DS_Store
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile
+*.xcarchive/
+*.ipa
+.env
+.env.*

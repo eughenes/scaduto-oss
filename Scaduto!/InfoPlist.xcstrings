@@ -1,0 +1,123 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Scaduto! protected backup" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegarde Scaduto! protégée"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geschützte Scaduto!-Sicherung"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia de seguridad protegida de Scaduto!"
+          }
+        }
+      }
+    },
+    "CFBundleDisplayName": {
+      "comment": "Bundle display name",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scaduto!"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scaduto!"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scaduto!"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Scaduto!"
+          }
+        }
+      }
+    },
+    "CFBundleName": {
+      "comment": "Bundle name",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scaduto!"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scaduto!"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scaduto!"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Scaduto!"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription": {
+      "comment": "Privacy - Camera Usage Description",
+      "localizations": {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scannez les codes-barres, étiquettes et dates limites des produits, et prenez des photos des produits."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scanne Produktbarcodes, Etiketten und Ablaufdaten und nimm Produktfotos auf."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escanea códigos de barras, etiquetas y caducidades de productos y haz fotos de los productos."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan product barcodes, labels and expiry dates, and take product photos."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scansiona codici a barre, etichette e scadenze e scatta foto dei prodotti."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
